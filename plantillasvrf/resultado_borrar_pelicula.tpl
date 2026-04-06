@@ -7,7 +7,7 @@
 <body>
 
 <div style="text-align:right; background:#AE46E3; padding:10px;">
-    Autor: María del Valle Ruiz Florido.
+    Autor: Valle
 </div>
 {if $exito}
     <h2>Película borrada correctamente</h2>
