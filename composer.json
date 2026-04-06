@@ -1,0 +1,19 @@
+{
+    "name": "mvall/dwes04",
+    "description": "Tarea 04 DWES",
+    "type": "project",
+    "minimum-stability": "dev",
+    "autoload": {"psr-4": {"VRF04\\":"srcvrf/"}},
+
+    "require": {
+        "smarty/smarty": "4.4.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/audit": false
+        },
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
