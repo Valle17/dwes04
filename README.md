@@ -1,8 +1,6 @@
-# dwes04 — Aplicación MVC con PHP, Smarty y PDO
+# movie-library-mvc
 
-Tarea 04 del módulo **Desarrollo Web en Entorno Servidor (DWES)**.
-
-Aplicación web PHP que sigue el patrón **MVC sencillo** (sin framework) para gestionar un catálogo de películas. Utiliza **Smarty** como motor de plantillas y **PDO** para el acceso a la base de datos.
+Aplicación web PHP que sigue el patrón **MVC** (sin framework) para gestionar un catálogo de películas. Utiliza **Smarty** como motor de plantillas y **PDO** para el acceso a la base de datos.
 
 ---
 
